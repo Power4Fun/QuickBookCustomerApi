@@ -1,6 +1,7 @@
 {
   "version": 2,
   "routes": [
+    { "src": "/", "dest": "/api/customers.vc.js" },
     { "src": "/customers", "dest": "/api/customers.vc.js" }
   ]
 }
